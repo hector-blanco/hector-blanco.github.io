@@ -18,6 +18,18 @@
   </p>
 </details>
 
+<details style="margin-bottom: 0.5em;">
+  <summary onclick="event.stopPropagation();">
+    The Reach of Institutional Segregation: Evidence from Racially Designated Public Housing, with
+    <a href="https://www.lucaperdoni.com/" target="_blank">Luca Perdoni</a>
+    [<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7460043" target="_blank">SSRN Link</a>]
+    
+  </summary>
+  <p style="font-size: 0.85em; margin-top: 0.1em;">
+    Racial segregation in U.S. cities has been partly attributed to institutions that organized housing along racial lines. Focusing on the first racially segregated public housing projects in the U.S., built by the Public Works Administration in the 1930s, we study the effects of such an institution on places and the extent to which those effects persist through the later residential choices of the people it reached. Using full-count Census data and a new set of planned-but-not-built projects as a comparison group, we first show that the projects tilted the racial composition of their sites toward the race of their designation, with little impact beyond its boundaries. We find that the racial exposure created by this shock persisted in households' later residential outcomes. A decade later, after most tenants had returned to the private market, a third of the racial exposure gap the program created for Black tenants remained in the neighborhoods they lived in. Suggestive evidence indicates that nearby residents who moved away also relocated toward the racial composition the project imposed rather than away from it. Our findings provide evidence that a place-based institution can affect segregation beyond the places where it was imposed by shaping the residential trajectories of the households it reaches.
+  </p>
+</details>
+
 <details style="margin-bottom: 0.5em">
   <summary onclick="event.stopPropagation();">
     Neighborhood Change and Local Economic Activity, with
@@ -31,17 +43,6 @@
   </p>
 </details>
 
-
-<details style="margin-bottom: 0.5em;">
-  <summary onclick="event.stopPropagation();">
-    New Deal Public Housing and Racial Segregation in U.S. Cities, with
-    <a href="https://www.lucaperdoni.com/" target="_blank">Luca Perdoni</a>
-    
-  </summary>
-  <p style="font-size: 0.85em; margin-top: 0.1em;">
-    Racial residential segregation in U.S. cities rose sharply during the first half of the twentieth century. We study whether early federal public housing contributed to this rise by examining the first projects built by the Public Works Administration in the mid-1930s, most of which were racially designated. Using newly assembled data on project locations linked to full-count Census records from 1910 to 1950 and comparing built to planned-but-not-built projects, we find that public housing reinforced the racial composition of project sites but had little effect on surrounding neighborhoods. The results suggest that early public housing played a limited role in shaping neighborhood-level segregation.
-  </p>
-</details>
 
 <details style="margin-bottom: 0.5em">
   <summary onclick="event.stopPropagation();">

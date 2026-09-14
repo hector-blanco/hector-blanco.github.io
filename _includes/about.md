@@ -10,6 +10,11 @@ You can contact me at [hector.blanco@rutgers.edu](mailto:hector.blanco@rutgers.e
 <br>
 <br>
 You can download my CV [here](/files/Blanco_CV.pdf).
+<br>
+<br>
+<br>
+
+**Attention**: I am not currently hiring research assistants. Please be wary of emails claiming otherwise.
 
 <!--
 I earned a M.S. in Economics from the Barcelona School of Economics in 2016 and a B.S. in Economics and Laws from Universitat Pompeu Fabra in 2015. 
