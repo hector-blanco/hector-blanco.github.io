@@ -61,7 +61,7 @@
   <summary onclick="event.stopPropagation();">
     Discrimination Against Housing Vouchers: Evidence from Online Rental Listings, with
     <a href="https://www.jaeheesong.com/" target="_blank">Jaehee Song</a>
-    [<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4819763" target="_blank">SSRN Link</a>]
+    [<a href="https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4819763" target="_blank">SSRN Link</a>], Revise and Resubmit, *Real Estate Economics*
     
   </summary>
   <p style="font-size: 0.85em; margin-top: 0.1em;">
