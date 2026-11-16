@@ -57,6 +57,7 @@
   </p>
 </details>
 
+<!--
 <details style="margin-bottom: 0.5em;">
   <summary onclick="event.stopPropagation();">
     Discrimination Against Housing Vouchers: Evidence from Online Rental Listings, with
@@ -68,13 +69,16 @@
     The Housing Choice Voucher program provides substantial rental subsidies to low-income households, yet many recipients struggle to secure housing with their vouchers, particularly in low-poverty areas. This paper examines a key bottleneck in the program: landlord discrimination against voucher holders. Using a nationwide dataset from a major online rental platform, we identify listings that explicitly seek or reject voucher holders. We find significant variation across metropolitan areas, with voucher-seeking listings ranging from nearly zero to 18 percent and voucher-rejecting listings ranging from nearly zero to 28 percent. Within metros, landlords in high-poverty neighborhoods with larger Black and voucher populations are more likely to seek voucher holders, while rejection of voucher holders is relatively more common in low-poverty neighborhoods. Using a difference-in-differences design, we provide causal evidence that statewide prohibitions on source-of-income discrimination significantly reduce voucher-rejecting listings, especially in low-poverty neighborhoods, effectively eliminating cross-neighborhood differences in discriminatory behavior.
   </p>
 </details>
+-->
 
 ### Publications
 
-There Goes the Neighborhood? The Local Impacts of State Policies that Override Municipal Zoning (with [Noémie Sportiche](https://noemiesportiche.netlify.app/)) \[[Link](https://www.aeaweb.org/articles?id=10.1257/app.20250044)\] \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4906689)\], *American Economic Journal: Applied Economics*, Forthcoming
+Discrimination Against Housing Vouchers: Evidence from Online Rental Listings (with [Jaehee Song](https://www.jaeheesong.com/)) \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4819763)\], *Real Estate Economics*, Accepted 
 
 Knocking it Down and Mixing it Up: The Impact of Public Housing Regenerations (with [Lorenzo Neri](https://sites.google.com/view/lorenzoneri)) \[[Link](https://doi.org/10.1162/rest.a.258)\] \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5159297)\], *The Review of Economics and Statistics*, Accepted 
 <!-- <br> <sub> Coverage: [GLA Housing](https://www.london.gov.uk/media/102314/download), [Nada Es Gratis](https://nadaesgratis.es/admin/son-los-edificios-de-renta-mixta-la-solucion-a-los-problemas-de-la-vivienda-publica) </sub>  -->
+
+There Goes the Neighborhood? The Local Impacts of State Policies that Override Municipal Zoning (with [Noémie Sportiche](https://noemiesportiche.netlify.app/)) \[[Link](https://www.aeaweb.org/articles?id=10.1257/app.20250044)\] \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4906689)\], *American Economic Journal: Applied Economics*, Forthcoming
 
 Can Fair Share Policies Expand Neighborhood Choice? Evidence from Bypassing Exclusionary Zoning under Massachusetts Chapter 40B (with [N. Sportiche](https://noemiesportiche.netlify.app/), [D. M. Cutler](https://scholar.harvard.edu/cutler/home), [M. Daepp](http://www.madeleinedaepp.com/), and E. M. Graves), *Housing Policy Debate*, 35(2), 210–242, 2025 \[[Link](https://www.tandfonline.com/doi/full/10.1080/10511482.2024.2320131)\] 
 <!-- <br> <sub> Coverage: [NLIHC](https://nlihc.org/resource/study-reveals-massachusettss-fair-share-housing-policy-counteracts-local-zoning) </sub> -->
