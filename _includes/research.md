@@ -73,10 +73,10 @@
 
 ### Publications
 
-Discrimination Against Housing Vouchers: Evidence from Online Rental Listings (with [Jaehee Song](https://www.jaeheesong.com/)) \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4819763)\], *Real Estate Economics*, Accepted 
-
 Knocking it Down and Mixing it Up: The Impact of Public Housing Regenerations (with [Lorenzo Neri](https://sites.google.com/view/lorenzoneri)) \[[Link](https://doi.org/10.1162/rest.a.258)\] \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5159297)\], *The Review of Economics and Statistics*, Accepted 
 <!-- <br> <sub> Coverage: [GLA Housing](https://www.london.gov.uk/media/102314/download), [Nada Es Gratis](https://nadaesgratis.es/admin/son-los-edificios-de-renta-mixta-la-solucion-a-los-problemas-de-la-vivienda-publica) </sub>  -->
+
+Discrimination Against Housing Vouchers: Evidence from Online Rental Listings (with [Jaehee Song](https://www.jaeheesong.com/)) \[[Link](http://doi.org/10.1111/1540-6229.70085)\] \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4819763)\], *Real Estate Economics*, Forthcoming 
 
 There Goes the Neighborhood? The Local Impacts of State Policies that Override Municipal Zoning (with [Noémie Sportiche](https://noemiesportiche.netlify.app/)) \[[Link](https://www.aeaweb.org/articles?id=10.1257/app.20250044)\] \[[SSRN Link](https://papers.ssrn.com/sol3/papers.cfm?abstract_id=4906689)\], *American Economic Journal: Applied Economics*, Forthcoming
 
